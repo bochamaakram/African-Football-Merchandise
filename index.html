@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CAF Official Store - African Football Merchandise</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/components.css" />
+    <link rel="stylesheet" href="styles/responsive.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="header-top">
+        <div class="container">
+          <div>Official CAF Merchandise Store</div>
+          <div>Free shipping on orders over $50</div>
+        </div>
+      </div>
+      <div class="header-main">
+        <div class="container">
+          <div class="logo">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/en/thumb/9/9a/Confederation_of_African_Football_logo.svg/1200px-Confederation_of_African_Football_logo.svg.png"
+              alt="CAF Logo"
+            />
+            <h1>CAF Store</h1>
+          </div>
+          <div class="search-bar">
+            <input type="text" placeholder="Search for products..." />
+            <button><i class="fas fa-search"></i></button>
+          </div>
+          <div class="header-actions">
+            <button><i class="fas fa-user"></i></button>
+            <button class="cart-btn">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="cart-count">0</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <nav>
+        <div class="container">
+          <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="caf.html">CAF</a></li>
+            <li><a href="tourist.html">Tourist Info</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <h2>Official CAF Merchandise</h2>
+        <p>
+          Show your support for African football with authentic jerseys,
+          apparel, and accessories from the Confederation of African Football
+        </p>
+        <a href="#products" class="btn">Shop Now</a>
+      </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>CAF News & Updates</h2>
+        </div>
+        <div class="news-grid" id="news-container">
+          <!-- News loaded via JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+      <div class="container">
+        <div class="section-title">
+          <h2>Featured Products</h2>
+        </div>
+        <div class="products-filter">
+          <button class="filter-btn active" data-filter="all">
+            All Products
+          </button>
+          <button class="filter-btn" data-filter="jerseys">Jerseys</button>
+          <button class="filter-btn" data-filter="t-shirts">T-Shirts</button>
+          <button class="filter-btn" data-filter="flags">Flags</button>
+          <button class="filter-btn" data-filter="accessories">
+            Accessories
+          </button>
+        </div>
+        <div class="products-grid" id="products-container">
+          <!-- Products loaded via JavaScript -->
+        </div>
+        <div class="pagination" id="pagination">
+          <!-- Pagination loaded via JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="overlay" id="overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+      <div class="cart-header">
+        <h3>Your Cart</h3>
+        <button class="close-cart"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="cart-items" id="cart-items">
+        <!-- Cart items loaded via JavaScript -->
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total:</span>
+          <span id="cart-total">$0.00</span>
+        </div>
+        <button class="checkout-btn">Proceed to Checkout</button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3>CAF Store</h3>
+            <p>
+              The official merchandise store of the Confederation of African
+              Football. Support your favorite teams with authentic apparel and
+              accessories.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h3>Shop</h3>
+            <ul class="footer-links">
+              <li><a href="#">National Teams</a></li>
+              <li><a href="#">Club Teams</a></li>
+              <li><a href="#">Jerseys</a></li>
+              <li><a href="#">T-Shirts</a></li>
+              <li><a href="#">Accessories</a></li>
+              <li><a href="#">Sale</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Customer Service</h3>
+            <ul class="footer-links">
+              <li><a href="#">Contact Us</a></li>
+              <li><a href="#">Shipping Info</a></li>
+              <li><a href="#">Returns & Exchanges</a></li>
+              <li><a href="#">Size Guide</a></li>
+              <li><a href="#">FAQs</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Contact</h3>
+            <ul class="footer-links">
+              <li>CAF Headquarters</li>
+              <li>City Centre, 6th October City</li>
+              <li>Cairo, Egypt</li>
+              <li>Email: store@cafonline.com</li>
+              <li>Phone: +20 2 3537 2006</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2023 Confederation of African Football. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+  </body>
+</html>
